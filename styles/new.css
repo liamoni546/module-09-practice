@@ -1,0 +1,172 @@
+/* shear styles */
+main > section{
+    margin: 120px;
+}
+body{
+    background-color: #F3F3F3;
+}
+.flex{
+    display: flex;
+}
+
+.bg1{
+    background-color: rgba(255, 144, 14, 0.1);;
+}
+.text-dark{
+    color: #131313;
+    
+}
+.text-light{
+    color: #424242;
+}
+.text-gray{
+    color: #727272;
+}
+.btn{
+    background-color: rgba(255, 144, 14, 1);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 20px 26px;
+    border: none;
+    border-radius: 8px;
+}
+
+
+
+/* nav section */
+.navbar,.bannar,.card-section{
+    max-width: 1440px;
+    margin: 0px auto;
+}
+.navbar{
+justify-content: space-between;
+align-items: center;
+}
+.manu{
+    list-style: none;
+}
+.link{
+    text-decoration: none;
+    padding-right: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.brand{
+    font-size: 2.4rem;
+    font-weight: 900;
+}
+/* bannar */
+.title{
+    font-size: 2.8rem;
+    font-weight: 900;
+}
+.heading{
+    max-width: 865px;
+    margin: 0px auto;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.bannar-img{
+    max-width: 100%;
+    margin: 0px auto;
+    padding-bottom: 30px;
+}
+
+
+/* card section */
+.card-section{
+margin-top: 40px;
+justify-content: space-between;
+align-items: center;
+gap: 45px;
+}
+
+.card{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 24px;
+}
+.card-title{
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+#q{
+    color: #727272;
+}
+#fea{
+    color: rgba(255, 144, 14, 1);
+}
+/* .text{
+    max-width: 570px;
+    margin: 250px auto;
+    text-align: center;
+} */
+
+
+
+
+
+
+
+/* view */
+.view-section{
+    max-width: 1440px;
+    margin: 0px auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+}
+.text-feature,.view-img{
+    max-width: 590px;
+    margin: 0px auto;
+}
+.view-img{
+    margin-top: 60px;
+    max-width: 100%;
+
+}
+.view-card{
+    border-radius: 4px;
+    background-color: white;
+    padding: 8px 15px;
+    margin-bottom: 20px;
+}
+.view-card h5{
+    margin-bottom: 10px;
+
+}
+.view-btn{
+    /* max-width: 1440px;
+    margin: 0px auto; */
+    width: 180px;
+    height: 130px;
+    text-align: center;
+    align-items: center;
+    margin-top: -60px;
+    margin-left: -70px;
+}
+
+
+/* small divice */
+@media screen and (max-width:576px) {
+    .navbar{
+        flex-direction: column;
+    }
+    .card{
+        
+        grid-template-columns: repeat(1,1fr);
+        
+        }
+        .card-section{
+            flex-direction: column;
+        }
+
+    .text{
+        margin-top: 15px;
+    }
+    .view-section{
+        flex-direction: column;
+    }
+    
+}
